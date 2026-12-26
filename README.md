@@ -1,49 +1,86 @@
-# **Cybersecurity Professional | Threat Hunting | Detection Engineering| Incident Response**
+# Agbolade Oyebanjo
 
-I am a cybersecurity practitioner focused on threat hunting, security operations, detection engineering, and incident response. My work centers on investigating suspicious activity, analyzing security telemetry, identifying potential threats, and translating findings into actionable detection and remediation strategies.
+### IT Generalist | Systems & Network Administration | IT Infrastructure | Cloud & Cybersecurity
 
-I apply a hands-on, evidence-driven approach to cybersecurity through practical labs, security investigations, detection development, and vulnerability management. I am particularly interested in understanding adversary behavior, correlating endpoint and network events, mapping observed activity to the MITRE ATT&CK framework, and improving an organization's ability to detect and respond to threats.
+IT professional with **12+ years of experience** supporting, administering, securing, and improving IT environments. My experience spans systems administration, network infrastructure, technical support, cloud technologies, infrastructure security, and IT operations.
 
-Through my projects, I aim to demonstrate practical security analysis, structured investigative thinking, repeatable technical workflows, and clear documentation of findings and recommendations.
+I enjoy solving technical problems, improving system reliability, automating repetitive tasks, and helping organizations maintain secure and efficient technology environments.
 
-# **Core Security Focus Areas**
+---
 
-- **Threat Hunting:** Hypothesis-driven investigations, suspicious activity analysis, endpoint telemetry, and threat behavior analysis.
-- **Detection Engineering:** SIEM queries, detection logic, alert validation, and false-positive analysis.
-- **Incident Response:** Event correlation, investigation timelines, incident scoping, and remediation recommendations.
-- **Vulnerability Management:** Risk prioritization, security configuration assessment, remediation, and validation.
-- **Threat Intelligence:** MITRE ATT&CK mapping, adversary behavior research, and intelligence-informed investigations.
+## Professional Focus
 
+- **IT Support & Operations:** Technical troubleshooting, Tier 1/2/3 support, incident resolution, end-user support, and IT documentation.
+- **Systems Administration:** Windows Server, Windows environments, Active Directory, Microsoft Entra ID, user administration, and access management.
+- **Network Infrastructure:** TCP/IP, DNS, DHCP, LAN/WAN, VPN, routing, switching, and firewall administration.
+- **Cloud & Microsoft Technologies:** Microsoft Azure, cloud infrastructure, identity management, and Microsoft security solutions.
+- **PowerShell & Automation:** Administrative scripting, user provisioning, system monitoring, log collection, and repetitive task automation.
+- **Infrastructure & Cybersecurity:** Vulnerability management, endpoint security, system hardening, security monitoring, and incident investigation.
 
-# **Tools & Technologies**
-- **Query & Scripting:** KQL, Python, PowerShell, Bash
-- **Security Monitoring:** SIEM concepts, endpoint telemetry, Sysmon
-- **Detection:** Sigma rules, detection logic, alert tuning
-- **Frameworks:** MITRE ATT&CK
-- **Security Practices:** Incident response, vulnerability management, security hardening
+## Technical Skills
 
-# **Featured Projects**
-**1. Advanced Threat Hunting Lab**
+| Area | Technologies & Skills |
+|---|---|
+| Operating Systems | Windows Server, Windows, Linux |
+| Microsoft Technologies | Active Directory, Microsoft Entra ID, Azure, Microsoft Defender, Microsoft Sentinel |
+| Networking | TCP/IP, DNS, DHCP, LAN/WAN, VPN, routing, switching, firewalls |
+| Security | Vulnerability Management, Endpoint Security, Threat Hunting, System Hardening |
+| Automation | PowerShell, Bash |
+| Security Tools | Tenable.io, Microsoft Sentinel, Microsoft Defender for Endpoint |
+| Query & Analysis | KQL |
+| IT Operations | Technical Support, Incident Management, Troubleshooting, Documentation |
 
-Hypothesis-driven threat investigations using security telemetry, KQL queries, event correlation, MITRE ATT&CK mapping, and documented findings.
+## Areas of Practical Experience
 
-**2. Detection Engineering & SIEM Analytics**
+- Windows systems and infrastructure administration.
+- Network infrastructure support and troubleshooting.
+- Microsoft Azure infrastructure and security.
+- PowerShell automation for IT administration and operational tasks.
+- Vulnerability assessment, prioritization, remediation, and validation.
+- Security monitoring, threat hunting, and incident investigation.
+- Endpoint protection and infrastructure hardening.
 
-Development and validation of detection rules, security analytics, test cases, and investigation runbooks.
+## Certifications
 
-**3. Incident Response & Digital Forensics**
+- CompTIA A+
+- CompTIA Network+
+- CompTIA Security+
+- Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)
+- Microsoft Certified: Security Operations Analyst Associate (SC-200)
 
-Incident investigation, evidence correlation, timeline reconstruction, incident scoping, and remediation planning.
+**Professional Development**
+- Certified Ethical Hacker (CEH) — Expected January 2027
+- Certified Information Systems Security Professional (CISSP) — Expected January 2027
 
-**4. Vulnerability Management & Security Automation**
+## Portfolio & Technical Projects
 
-Risk-based vulnerability prioritization, automated reporting, remediation workflows, and validation scripts.
+I use this GitHub profile to document technical learning, practical exercises, automation, infrastructure administration, and cybersecurity projects.
 
+Areas of focus include:
 
-# **My Approach to Cybersecurity**
-I believe effective cybersecurity requires curiosity, critical thinking, evidence-based decisions, and continuous improvement. I aim to develop practical, reproducible security solutions while strengthening my ability to investigate threats, communicate findings, and recommend effective remediation.
+- Windows Server and systems administration labs.
+- PowerShell IT automation.
+- Microsoft Azure infrastructure and security labs.
+- Vulnerability management and security operations.
+- Enterprise networking and infrastructure troubleshooting.
 
-# **Connect With Me**
-- **GitHub:** @hullerbd
-- **LinkedIn:** (https://www.linkedin.com/in/agbolade-oyebanjo/)
-  
+Project repositories will be organized and featured as the portfolio develops.
+
+## Professional Experience
+
+My professional experience includes roles in:
+
+- IT infrastructure and systems engineering.
+- Systems and network administration.
+- Infrastructure security analysis.
+- Vulnerability management.
+- Cybersecurity and infrastructure support.
+
+Across these roles, I have worked with enterprise systems, network environments, security technologies, troubleshooting, operational support, and infrastructure improvement.
+
+## Connect With Me
+
+- **LinkedIn:** [Agbolade Oyebanjo](https://www.linkedin.com/in/agbolade-oyebanjo-a7b88660/)
+- **GitHub:** [github.com/hullerbd](https://github.com/hullerbd)
+
+I'm interested in opportunities involving IT Generalist support, systems administration, network infrastructure, Microsoft technologies, cloud operations, and infrastructure security.
